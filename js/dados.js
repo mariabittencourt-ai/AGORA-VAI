@@ -68,16 +68,16 @@ window.DADOS = {
       { src: "assets/fotos/hero-3.jpg", alt: "Coxinhas fritas na hora" },
       { src: "assets/fotos/hero-4.jpg", alt: "Açaí trufado no copo" }
     ],
-    sobre: { src: "assets/fotos/sobre.jpg", alt: "Doces artesanais feitos pela equipe da Doces Delas", nome: "Foto da nossa cozinha" },
-    links: { src: "assets/fotos/links-destaque.jpg", alt: "Seleção de doces da Doces Delas", nome: "Doces Delas" },
+    sobre: { src: "assets/fotos/sobre.jpg", alt: "Bandeja de doces de festa com palha italiana e Oreo, feitos pela Doces Delas", nome: "Foto da nossa cozinha" },
+    links: { src: "assets/fotos/links-destaque.jpg", alt: "Caixas de palha italiana de amendoim e de Oreo", nome: "Doces Delas" },
     og: "assets/fotos/og.jpg", // 1200x630 — usada no compartilhamento
     instagram: [
-      { src: "assets/fotos/insta-1.jpg", alt: "Foto do Instagram da Doces Delas: cones trufados" },
-      { src: "assets/fotos/insta-2.jpg", alt: "Foto do Instagram da Doces Delas: palhas italianas" },
-      { src: "assets/fotos/insta-3.jpg", alt: "Foto do Instagram da Doces Delas: coxinhas" },
-      { src: "assets/fotos/insta-4.jpg", alt: "Foto do Instagram da Doces Delas: açaí trufado" },
-      { src: "assets/fotos/insta-5.jpg", alt: "Foto do Instagram da Doces Delas: brownies" },
-      { src: "assets/fotos/insta-6.jpg", alt: "Foto do Instagram da Doces Delas: caixas presenteáveis" }
+      { src: "assets/fotos/insta-1.jpg", alt: "Palha italiana de Oreo embalada com a etiqueta da Doces Delas" },
+      { src: "assets/fotos/insta-2.jpg", alt: "Brigadeiros com granulado em forminhas" },
+      { src: "assets/fotos/insta-3.jpg", alt: "Coxinha de frango aberta mostrando o recheio cremoso" },
+      { src: "assets/fotos/insta-4.jpg", alt: "Copo de açaí em camadas com creme" },
+      { src: "assets/fotos/insta-5.jpg", alt: "Caixa de brigadeiros pretos e brancos" },
+      { src: "assets/fotos/insta-6.jpg", alt: "Copo de açaí com creme na mão" }
     ]
   },
 

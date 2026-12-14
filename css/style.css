@@ -1,4 +1,4 @@
-﻿/* Doces Delas Doceria â€” estilos (mobile-first) */
+/* Doces Delas Doceria — estilos (mobile-first) */
 :root {
   --creme: #FFF6E9;
   --creme2: #F8E9D0;
@@ -29,7 +29,7 @@ h1, h2, h3, p { margin: 0; }
 .wrap { width: min(1160px, 100% - 40px); margin-inline: auto; }
 [hidden] { display: none !important; }
 
-/* TÃ­tulos */
+/* Títulos */
 .titulo-xl, .titulo-lg, .titulo-md { font-family: var(--f-tit); font-weight: 700; line-height: 1.02; letter-spacing: -.01em; }
 .titulo-xl { font-size: clamp(3rem, 12vw, 6rem); }
 .titulo-lg { font-size: clamp(2.3rem, 8vw, 4.2rem); margin-bottom: 28px; }
@@ -38,7 +38,7 @@ h1, h2, h3, p { margin: 0; }
 .dest { color: var(--ouro-esc); }
 .sub { font-family: var(--f-tit); font-size: 1.6rem; font-weight: 600; margin: 40px 0 16px; }
 
-/* BotÃµes */
+/* Botões */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 2px solid transparent; border-radius: 999px; padding: 12px 24px; font: 700 1rem/1.2 var(--f-txt); text-decoration: none; cursor: pointer; transition: transform .2s, box-shadow .2s, background .2s; min-height: 46px; }
 .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(59, 31, 26, .18); }
 .btn--ouro { background: var(--ouro); color: var(--choc); }
@@ -105,12 +105,12 @@ h1, h2, h3, p { margin: 0; }
 .marquee__grupo i { font-style: normal; color: var(--ouro); }
 @keyframes rola { to { transform: translateX(-50%); } }
 
-/* SeÃ§Ãµes */
+/* Seções */
 .sec { padding: 64px 0; }
 .sec--curta { padding: 24px 0; }
 .sec--sage { background: var(--salvia-cl); }
 
-/* CardÃ¡pio */
+/* Cardápio */
 .chips { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 20px; scrollbar-width: thin; }
 .chip { flex: none; font: 700 .95rem var(--f-txt); color: var(--choc); background: transparent; border: 2px solid var(--choc); border-radius: 999px; padding: 9px 18px; cursor: pointer; min-height: 44px; }
 .chip[aria-pressed="true"] { background: var(--choc); color: var(--creme); }
@@ -185,7 +185,7 @@ h1, h2, h3, p { margin: 0; }
 .enc .titulo-lg { margin-bottom: 16px; }
 .lista { display: grid; gap: 10px; margin-bottom: 24px; }
 .lista li { position: relative; background: #fff; border-radius: 16px; padding: 13px 18px 13px 46px; font-weight: 500; }
-.lista li::before { content: "â™¡"; position: absolute; left: 18px; color: var(--ouro-esc); font-weight: 700; }
+.lista li::before { content: "♡"; position: absolute; left: 18px; color: var(--ouro-esc); font-weight: 700; }
 
 /* Depoimentos */
 .deps { display: grid; gap: 16px; }
@@ -260,7 +260,7 @@ h1, h2, h3, p { margin: 0; }
   .marco__mais { display: inline-block; }
 }
 
-/* ---------- PÃ¡gina /links ---------- */
+/* ---------- Página /links ---------- */
 .links-page { background: var(--creme); }
 .lk { width: min(560px, 100% - 32px); margin: 0 auto; padding: 32px 0 110px; display: grid; gap: 22px; }
 .lk__perfil { text-align: center; display: grid; gap: 8px; justify-items: center; }
