@@ -121,24 +121,24 @@ window.DADOS = {
     texto: "Essa história começou com seis cestas e R$ 100. Não era muito, mas era o bastante para fazer, embalar e entregar com o coração. Hoje a gente segue no mesmo ritmo: cada doce é feito à mão, com ingrediente bom e atenção nos detalhes, porque doce de verdade é aquele que chega inteiro e dá vontade de repetir."
   },
 
-  /* ---------- Nossa história (rascunhos — troque pelos seus textos) ---------- */
+  /* ---------- Nossa história ---------- */
   marcos: [
-    { ano: "2021", titulo: "A ideia nasce",
-      texto: "Uma vontade grande de adoçar o dia dos outros e uma cozinha cheia de receita. Seis cestas e R$ 100 foram o primeiro passo." },
-    { ano: "2021–2023", titulo: "Aprendendo na prática",
-      texto: "Anos de teste, erro e acerto. A gente aprendeu a ouvir quem provava, ajustou o ponto de cada receita e foi ganhando confiança, uma encomenda de cada vez." },
-    { ano: "2025", titulo: "Nasce a Doces Delas Doceria",
-      texto: "O carinho virou marca, com nome, identidade e um cantinho só nosso. A Doces Delas Doceria abre as portas, ou melhor, as sacolas de entrega." },
-    { ano: "2025", titulo: "Só delivery, do nosso jeito",
-      texto: "Sem loja física: o doce sai da cozinha direto para a sua casa. Funcionamos de segunda a sexta à tarde, para chegar fresquinho." },
-    { ano: "Final de 2025", titulo: "Mais perto de você",
-      texto: "Além do nosso cardápio oficial, passamos a atender também por aplicativos, para você pedir pelo canal que for mais fácil." },
-    { ano: "2026", titulo: "E o que vem por aí",
-      texto: "Mais sabores, mais encomendas e a mesma vontade do primeiro dia. Quem provou já sabe: ainda tem muito doce pela frente." }
+    { ano: "2021", titulo: "O nascimento da Doces Delas",
+      texto: "A Doces Delas nasceu de um sonho: vender cones trufados e construir nosso próprio negócio. Mas, antes de começar, precisávamos levantar o dinheiro para investir. Foi assim que surgiu a ideia de vender cestas para o Dia dos Namorados. Conseguimos vender aproximadamente seis cestas e utilizamos todo o dinheiro arrecadado para comprar os primeiros ingredientes dos nossos cones trufados. Nossa primeira operação aconteceu no bairro Uruguai, na zona Leste de Teresina, onde Jackira morava. Foi ali que tudo começou!" },
+    { ano: "2021–2023", titulo: "Primeiros passos e desafios",
+      texto: "Começamos a conquistar clientes e crescer nas redes sociais, trabalhando principalmente com a venda de cones trufados. Porém, ainda muito jovens e com pouca experiência no empreendedorismo, enfrentamos dificuldades e situações que acabaram nos desanimando. Em 2023, decidimos fazer uma pausa para amadurecer, aprender mais e entender melhor o caminho que queríamos seguir." },
+    { ano: "2025", titulo: "Um novo começo",
+      texto: "Voltamos com outra mentalidade, mais maduras e determinadas a construir nosso próprio caminho. Sempre tivemos o desejo de conquistar nossa independência profissional e sabíamos que queríamos empreender. Recomeçamos com apenas R$ 100 de investimento, produzindo palhas italianas para vender na universidade e entre amigos do trabalho. Nosso Instagram continuava ativo e, aos poucos, nossos antigos clientes começaram a acompanhar esse novo capítulo." },
+    { ano: "2025", titulo: "O retorno dos cones trufados",
+      texto: "Com a volta da doceria, nossos clientes começaram a pedir um produto muito especial: os cones trufados! Atendendo a esses pedidos, trouxemos de volta o doce que deu origem ao nosso negócio, resgatando um pouco da nossa história e fortalecendo nossa conexão com quem sempre esteve conosco." },
+    { ano: "Final de 2025", titulo: "A chegada das coxinhas",
+      texto: "Decidimos sair um pouco da nossa zona de conforto e ampliar o cardápio com a venda de coxinhas. A novidade foi um verdadeiro marco para a Doces Delas, trazendo maior reconhecimento para a marca e impulsionando nossas vendas. Foi mais uma prova de que inovar e acreditar em novas possibilidades poderia nos levar ainda mais longe." },
+    { ano: "2026", titulo: "Novos sabores, novos sonhos",
+      texto: "Chegamos a 2026 com mais uma novidade: o açaí trufado! Continuamos buscando novas oportunidades, ampliando nosso cardápio e pensando sempre além do que já conquistamos. Nossa essência permanece a mesma desde o início: trabalhar com dedicação, oferecer produtos de qualidade e levar amor em forma de doce para cada cliente." }
   ],
   fechamento: {
-    titulo: "Obrigada por fazer parte.",
-    texto: "Cada pedido que chega é um voto de confiança. A gente continua fazendo com o mesmo carinho de sempre."
+    titulo: "E essa história ainda está só começando! ❤️",
+    texto: "Hoje, somos imensamente gratas a todos que fizeram e fazem parte dessa trajetória. Cada pedido, cada indicação, cada mensagem e cada cliente que escolhe a Doces Delas contribui para que esse sonho continue crescendo. Começamos com seis cestas, R$ 100 e muita vontade de fazer acontecer."
   },
 
   /* ---------- Encomendas e festas ---------- */
