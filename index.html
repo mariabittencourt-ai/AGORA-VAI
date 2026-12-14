@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doces Delas Doceria | Doces artesanais com delivery em Teresina-PI</title>
+<meta name="description" content="Cones trufados, palha italiana, coxinhas, açaí trufado e brownies feitos à mão. Delivery em Teresina-PI, de segunda a sexta, das 14h às 17h. Peça pelo Instadelivery.">
+<meta name="theme-color" content="#FFF6E9">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/favicon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Doces Delas Doceria">
+<meta property="og:title" content="Doces Delas Doceria | Bateu a vontade. Chegou doce.">
+<meta property="og:description" content="Doces artesanais com delivery em Teresina-PI. Peça pelo nosso cardápio e use o cupom PRIMEIRA10 no primeiro pedido.">
+<!-- Troque por URL absoluta (https://seudominio/assets/fotos/og.jpg) quando o site for publicado -->
+<meta property="og:image" content="assets/fotos/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fredoka:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "Doces Delas Doceria",
+  "description": "Doceria artesanal só delivery em Teresina-PI: cones trufados, palha italiana, coxinhas, açaí trufado e brownies.",
+  "image": "assets/fotos/og.jpg",
+  "telephone": "+55 86 98814-3564",
+  "areaServed": { "@type": "City", "name": "Teresina" },
+  "servesCuisine": "Doces e salgados artesanais",
+  "foundingDate": "2025",
+  "sameAs": ["https://instagram.com/ddelas.the"],
+  "potentialAction": { "@type": "OrderAction", "target": "https://instadelivery.com.br/docesdelasthe" },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "14:00",
+    "closes": "17:00"
+  }]
+}
+</script>
+</head>
+<body data-base="">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- 1. HEADER -->
+<header class="topo" id="topo">
+  <div class="topo__in">
+    <a class="logo" href="#topo" aria-label="Doces Delas Doceria, início">
+      <img src="assets/img/logo-recorte.png" alt="Doces Delas Doceria" width="150" height="48" data-nome="Doces Delas">
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#historia">Nossa história</a>
+      <a href="#encomendas">Encomendas</a>
+      <a href="#contato">Contato</a>
+      <a class="btn btn--ouro nav__cta" data-link="pedir">Fazer pedido <span aria-hidden="true">↗</span></a>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- 2. HERO -->
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div class="hero__txt">
+      <p class="pilula reveal">Doces Delas Doceria · Desde 2025</p>
+      <h1 class="titulo-xl reveal"><span>Bateu a vontade.</span> <span class="dest">Chegou doce.</span></h1>
+      <p class="hero__sub reveal" data-bind="heroSub"></p>
+      <div class="hero__btns reveal">
+        <a class="btn btn--ouro btn--lg" data-link="pedir">Pedir agora <span aria-hidden="true">↗</span></a>
+        <a class="btn btn--linha btn--lg" data-link="whatsapp">Chamar no WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="hero__apps reveal">Também estamos no <a data-link="ifood">iFood</a> e na <a data-link="food99">99Food</a></p>
+      <div class="selos reveal">
+        <span class="selo">Só delivery · Teresina</span>
+        <span class="status" data-status role="status"><i class="status__dot" aria-hidden="true"></i><span data-status-txt>Verificando horário…</span></span>
+      </div>
+    </div>
+    <div class="hero__fone reveal">
+      <div class="fone" aria-label="Fotos dos nossos doces">
+        <div class="fone__tela" id="slides"></div>
+        <button class="fone__pause" id="pausar" aria-pressed="false" aria-label="Pausar slideshow"><span aria-hidden="true">❚❚</span></button>
+      </div>
+      <span class="orn orn--a" aria-hidden="true">♡</span>
+      <span class="orn orn--b" aria-hidden="true">✳</span>
+    </div>
+  </div>
+</section>
+
+<!-- 3. MARQUEE -->
+<div class="marquee" aria-hidden="true"><div class="marquee__trilho" id="marquee"></div></div>
+
+<!-- 4. CARDÁPIO -->
+<section class="sec" id="cardapio">
+  <div class="wrap">
+    <h2 class="titulo-lg reveal"><span>Escolhe o seu.</span> <span class="dest">A gente leva.</span></h2>
+    <div class="chips reveal" id="chips" role="group" aria-label="Categorias do cardápio"></div>
+  </div>
+  <div class="carrossel reveal">
+    <div class="carrossel__ctl wrap">
+      <button class="seta" id="cPrev" aria-label="Anterior">←</button>
+      <button class="seta" id="cNext" aria-label="Próximo">→</button>
+    </div>
+    <ul class="trilho" id="produtos" tabindex="0" aria-label="Produtos do cardápio"></ul>
+  </div>
+  <div class="wrap cardapio__fim reveal">
+    <p>Sabores e valores atualizados no cardápio online</p>
+    <a class="btn btn--escuro" data-link="pedir">Ver cardápio completo <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+
+<!-- 5. CUPOM -->
+<section class="sec sec--curta" id="cupom">
+  <div class="wrap">
+    <div class="cupom reveal">
+      <span class="orn orn--c" aria-hidden="true">✳</span>
+      <p class="cupom__rot">Primeiro pedido? Tem presente ♡</p>
+      <p class="cupom__txt" data-bind="cupomTexto"></p>
+      <div class="cupom__linha">
+        <code class="cupom__cod" data-bind="cupom"></code>
+        <button class="btn btn--escuro" data-copiar>Copiar cupom</button>
+      </div>
+      <a class="btn btn--creme" data-link="pedir">Pedir no Instadelivery <span aria-hidden="true">↗</span></a>
+      <p class="sr" aria-live="polite" data-copiado-live></p>
+    </div>
+  </div>
+</section>
+
+<!-- 6. ONDE PEDIR -->
+<section class="sec" id="pedir">
+  <div class="wrap">
+    <h2 class="titulo-lg reveal"><span>Onde pedir.</span> <span class="dest">É rapidinho.</span></h2>
+    <a class="card-insta reveal" data-link="pedir">
+      <span class="pilula pilula--esc">Nosso cardápio oficial</span>
+      <strong class="card-insta__t">Instadelivery</strong>
+      <span class="card-insta__d">Todos os sabores, valores e opções de entrega num só lugar. É por aqui que o pedido fica mais fácil.</span>
+      <span class="btn btn--ouro">Fazer pedido <span aria-hidden="true">↗</span></span>
+    </a>
+    <h3 class="sub reveal">Prefere pedir por app?</h3>
+    <div class="apps">
+      <a class="app reveal" data-link="ifood">
+        <strong>iFood</strong>
+        <span data-bind="ifoodLegenda"></span>
+        <span class="app__ir">Abrir ↗</span>
+      </a>
+      <a class="app reveal" data-link="food99">
+        <strong>99Food</strong>
+        <span>Também por lá, pertinho de você.</span>
+        <span class="app__ir">Abrir ↗</span>
+      </a>
+    </div>
+    <p class="horario reveal"><strong>Horário:</strong> <span data-bind="horarioTxt"></span>. <span data-bind="horarioFechado"></span>.</p>
+  </div>
+</section>
+
+<!-- 7. SOBRE -->
+<section class="sec sec--sage" id="sobre">
+  <div class="wrap sobre">
+    <div class="sobre__foto reveal">
+      <div class="moldura" id="sobreFoto"></div>
+      <div class="rodela" aria-hidden="true">
+        <svg viewBox="0 0 120 120" width="120" height="120"><defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+          <text><textPath href="#circ">feito com ♡ amor · feito com ♡ amor · </textPath></text>
+        </svg>
+        <span>♡</span>
+      </div>
+    </div>
+    <div class="sobre__txt">
+      <h2 class="titulo-lg reveal"><span>Tem receita.</span> <span>Tem capricho.</span> <span class="dest">Tem carinho.</span></h2>
+      <p class="reveal" data-bind="sobreTexto"></p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. NOSSA HISTÓRIA -->
+<section class="sec" id="historia">
+  <div class="wrap">
+    <h2 class="titulo-lg reveal"><span>Nossa história.</span> <span class="dest">Doce desde o começo.</span></h2>
+    <div class="tl__ctl" aria-label="Navegar na linha do tempo">
+      <button class="seta" id="tPrev" aria-label="Marco anterior">←</button>
+      <button class="seta" id="tNext" aria-label="Próximo marco">→</button>
+    </div>
+  </div>
+  <ol class="tl" id="timeline" tabindex="0" aria-label="Linha do tempo"></ol>
+  <div class="wrap">
+    <div class="fecha reveal" id="fechamento"></div>
+  </div>
+</section>
+
+<!-- 9. ENCOMENDAS -->
+<section class="sec sec--sage" id="encomendas">
+  <div class="wrap enc">
+    <div>
+      <h2 class="titulo-lg reveal"><span>Encomendas</span> <span class="dest">e festas.</span></h2>
+      <p class="reveal">Aniversário, reunião, presente ou só aquela vontade grande de dividir: a gente monta o pedido do tamanho da sua ocasião.</p>
+    </div>
+    <div>
+      <ul class="lista reveal" id="listaEnc"></ul>
+      <a class="btn btn--escuro btn--lg reveal" data-link="orcamento">Fazer orçamento no WhatsApp <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 10. DEPOIMENTOS -->
+<section class="sec" id="depoimentos" hidden>
+  <div class="wrap">
+    <h2 class="titulo-lg reveal"><span>Quem provou,</span> <span class="dest">conta.</span></h2>
+    <p class="nota reveal" id="notaIfood" hidden></p>
+    <div class="deps" id="deps"></div>
+  </div>
+</section>
+
+<!-- 11. INSTAGRAM -->
+<section class="sec" id="instagram">
+  <div class="wrap">
+    <a class="insta-card reveal" data-link="instagram">
+      <span class="pilula pilula--esc">Instagram</span>
+      <strong data-bind="instaUser"></strong>
+      <span>Bastidores, novidades e os doces do dia. Vem seguir a gente.</span>
+      <span class="btn btn--ouro">Seguir <span aria-hidden="true">↗</span></span>
+    </a>
+    <ul class="grade reveal" id="gradeInsta"></ul>
+  </div>
+</section>
+
+</main>
+
+<!-- 12. FOOTER -->
+<footer class="rodape" id="contato">
+  <div class="wrap">
+    <div class="rodape__topo">
+      <img src="assets/img/logo-recorte.png" alt="Doces Delas Doceria" width="150" height="48" data-nome="Doces Delas" class="rodape__logo">
+      <p class="titulo-md"><span>Pra adoçar o dia.</span> <span class="dest">Pra dividir com quem você ama.</span></p>
+    </div>
+    <div class="rodape__cols">
+      <nav aria-label="Rodapé">
+        <h3>Navegue</h3>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#historia">Nossa história</a>
+        <a href="#encomendas">Encomendas</a>
+        <a href="links/">Links rápidos</a>
+      </nav>
+      <div>
+        <h3>Peça pelo Instadelivery</h3>
+        <a class="btn btn--ouro" data-link="pedir">Fazer pedido <span aria-hidden="true">↗</span></a>
+        <p class="peq">Também no <a data-link="ifood">iFood</a> (como Majo Açaí) e na <a data-link="food99">99Food</a>.</p>
+      </div>
+      <div>
+        <h3>Fale com a gente</h3>
+        <a data-link="duvida">WhatsApp <span data-bind="whatsTxt"></span></a>
+        <a data-link="instagram"><span data-bind="instaUser"></span></a>
+        <p class="peq"><span data-bind="horarioTxt"></span>.<br>Só delivery em Teresina-PI.</p>
+      </div>
+    </div>
+    <div class="rodape__fim">
+      <p>© 2026 Doces Delas Doceria</p>
+      <a href="#topo">Voltar ao topo ↑</a>
+    </div>
+  </div>
+</footer>
+
+<!-- 13. WHATSAPP FLUTUANTE -->
+<a class="zap" data-link="duvida" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="none" stroke="#fff" stroke-width="1.8" d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path fill="#fff" d="M9 8.5c.3 2.6 3.9 6 6.5 6.2l1.2-1.3-2-1-1 .7c-.9-.4-2-1.5-2.4-2.4l.7-1-1-2z"/></svg>
+</a>
+
+<script src="js/dados.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Links | Doces Delas Doceria</title>
+<meta name="description" content="Peça seus doces da Doces Delas Doceria, delivery em Teresina-PI: Instadelivery, iFood, 99Food, WhatsApp e Instagram.">
+<meta name="theme-color" content="#FFF6E9">
+<link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Doces Delas Doceria | Links">
+<meta property="og:description" content="Todos os jeitos de pedir os doces da Doces Delas, em Teresina-PI.">
+<meta property="og:image" content="../assets/fotos/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fredoka:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="links-page" data-base="../">
+<main class="lk">
+  <header class="lk__perfil">
+    <img class="lk__avatar" src="../assets/img/logo.png" alt="Logo da Doces Delas Doceria" width="112" height="112" data-nome="DD">
+    <h1 class="lk__nome">Doces Delas Doceria</h1>
+    <p class="lk__sub">Só delivery · desde 2025</p>
+    <span class="status" data-status role="status"><i class="status__dot" aria-hidden="true"></i><span data-status-txt>Verificando horário…</span></span>
+  </header>
+
+  <a class="lk__destaque" data-link="pedir">
+    <div class="lk__foto" id="lkFoto"></div>
+    <span class="btn btn--ouro lk__pedir">Pedir agora <span aria-hidden="true">↗</span></span>
+  </a>
+
+  <div class="lk__cupom">
+    <div>
+      <p class="lk__cupom-rot">Cupom do primeiro pedido</p>
+      <code class="cupom__cod" data-bind="cupom"></code>
+    </div>
+    <button class="btn btn--escuro" data-copiar>Copiar</button>
+    <p class="sr" aria-live="polite" data-copiado-live></p>
+  </div>
+
+  <nav class="lk__lista" aria-label="Links">
+    <a class="lk__btn lk__btn--grande" data-link="pedir"><span>Cardápio Instadelivery<small>Nosso cardápio oficial</small></span><b aria-hidden="true">↗</b></a>
+
+    <h2 class="lk__tit">Outras opções para pedir</h2>
+    <a class="lk__btn" data-link="ifood"><span>iFood<small data-bind="ifoodCurta"></small></span><b aria-hidden="true">↗</b></a>
+    <a class="lk__btn" data-link="food99"><span>99Food</span><b aria-hidden="true">↗</b></a>
+
+    <h2 class="lk__tit">Fale e conheça</h2>
+    <a class="lk__btn" data-link="duvida"><span>WhatsApp<small data-bind="whatsTxt"></small></span><b aria-hidden="true">↗</b></a>
+    <a class="lk__btn" data-link="orcamento"><span>Encomendas<small>Orçamento para festas</small></span><b aria-hidden="true">↗</b></a>
+    <a class="lk__btn" data-link="historia"><span>Nossa história</span><b aria-hidden="true">→</b></a>
+    <a class="lk__btn" data-link="site"><span>Site completo</span><b aria-hidden="true">→</b></a>
+    <a class="lk__btn" data-link="instagram"><span>Instagram<small data-bind="instaUser"></small></span><b aria-hidden="true">↗</b></a>
+  </nav>
+
+  <section id="depoimentos" hidden>
+    <h2 class="lk__tit">Quem provou, conta</h2>
+    <p class="nota" id="notaIfood" hidden></p>
+    <div class="deps" id="deps"></div>
+  </section>
+
+  <section>
+    <h2 class="lk__tit">No Instagram</h2>
+    <ul class="grade" id="gradeInsta"></ul>
+  </section>
+
+  <p class="lk__fim"><span data-bind="horarioTxt"></span> · © 2026 Doces Delas Doceria</p>
+</main>
+
+<div class="lk__barra"><a class="btn btn--ouro btn--lg" data-link="pedir">Pedir agora <span aria-hidden="true">↗</span></a></div>
+
+<script src="../js/dados.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
